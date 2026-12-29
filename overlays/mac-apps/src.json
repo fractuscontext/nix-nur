@@ -40,9 +40,9 @@
     		"sha256": "403225bf49228ba17bba78f7369b542fd91b60ec338be0a4bf9e0759e03dff5a"
     	},
     	"telegram-desktop": {
-    		"version": "v7.5.3",
-    		"url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.3/td-setup-mac-7.5.3.dmg",
-    		"sha256": "b8a20a21bb48ec9d67aada4435dbe420e540dcbfd5745dae6987ba61cee8fc65"
+    		"version": "v7.5.4",
+    		"url": "https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-mac-7.5.4.dmg",
+    		"sha256": "4b40d33daa3659bcfd1cea0818c65f9a3b9bd75a0be82a8c4d20c760e543850f"
     	},
 			"ungoogled-chromium-x64": {
     		"version": "159.0.8154.112-1.1",
